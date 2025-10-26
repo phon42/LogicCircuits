@@ -1,0 +1,1 @@
+# To save a new circuit template, create a class within this folder which extends Circuit.
